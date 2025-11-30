@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hipervínculos con CSS</title>
+
+    <!-- ICONOS -->
+    <script src="https://kit.fontawesome.com/f0692e93bd.js" crossorigin="anonymous"></script>
+
+    <!-- CSS ENLAZADOS -->
+    <link rel="stylesheet" href="css/EstiloNav.css">
+    <link rel="stylesheet" href="css/content.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav>
+        <input type="checkbox" id="check">
+        <label for="check" class="checkbtn">
+            <i class="fa fa-bars"></i>
+        </label>
+
+        <a class="enlace">
+            <img src="imagenes/9bb722f0e85ddbc1ce0f064534fd2311-icono-del-lenguaje-de-programacion-python.webp" class="navbar-logo">
+        </a>
+
+        <ul>
+            <li><i class="fa-solid fa-house"></i>
+                <a href="#" onclick="cargarPagina('paginas/inicio.html')">Inicio</a>
+            </li>
+
+            <li><i class="fa-solid fa-address-card"></i>
+                <a href="#" onclick="cargarPagina('paginas/nosotros.html')">Nosotros</a>
+            </li>
+
+            <li><i class="fa-solid fa-box"></i>
+                <a href="#" onclick="cargarPagina('paginas/productos.html')">Productos</a>
+            </li>
+
+            <li><i class="fa-solid fa-gear"></i>
+                <a href="#" onclick="cargarPagina('paginas/servicios.html')">Servicios</a>
+            </li>
+
+            <li><i class="fa-solid fa-phone"></i>
+                <a href="#" onclick="cargarPagina('paginas/contactenos.html')">Contáctenos</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO QUE CAMBIA -->
+    <div class="Contenido" id="contenido">
+        <!-- Se cargan las páginas aquí -->
+    </div>
+
+    <footer>
+        Espacio para redes sociales, enlaces y más...
+    </footer>
+
+    <!-- JS ENLAZADO -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+

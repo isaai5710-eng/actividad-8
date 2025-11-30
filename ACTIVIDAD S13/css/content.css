@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.Contenido {
+    padding: 40px;
+    font-size: 18px;
+}
+
+footer {
+    background-color: #888;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}

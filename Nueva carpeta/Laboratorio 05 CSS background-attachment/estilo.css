@@ -1,0 +1,17 @@
+body {
+    background-image: url("44651331-light-blue-gradient-abstract-waves-design-vector-background.jpg");
+    background-attachment: fixed;
+}
+
+h1 {
+    color: yellow;
+}
+
+h2 {
+    color: red;
+}
+
+p {
+    text-align: justify;
+    font-size: 15pt;
+}
